@@ -2,7 +2,7 @@
 no_site_title: true
 ---
 <img src="https://avatars0.githubusercontent.com/u/35607965" alt="OCFL Hand-drive logo" style="float:right;width:307px;height:307px;"/>
-# Oxford Common File Layout Specification FIXME Change Log
+# Oxford Common File Layout Specification v2.0 Change Log
 {:.no_toc}
 
 FIXME
@@ -21,12 +21,14 @@ License](https://creativecommons.org/licenses/by/4.0/). [OCFL logo:
 [Patrick Hochstenbach](http://orcid.org/0000-0001-8390-6171) is
 licensed under [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).
 
-## Changes from OCFL v1.1 to FIXME
+## Changes from OCFL v1.1 to v2.0
 
 FIXME - Intro
 
-### Additions in FIXME
+### Additions in v2.0
 
-### Clarifications in FIXME
+Updated the specification version to 2.0. The [Object Conformance Declaration](https://ocfl.io/draft/spec/#object-conformance-declaration) is `0=ocfl_object_2.0`, the [Root Conformance Declaration](https://ocfl.io/draft/spec/#root-conformance-declaration) is `0=ocfl_2.0`, and the inventory [`type`](https://ocfl.io/draft/spec/#inventory-structure) is `https://ocfl.io/2.0/spec/#inventory`. Examples in the specification and implementation notes updated accordingly.
+
+### Clarifications in v2.0
 
 ### Corrections to validation codes
