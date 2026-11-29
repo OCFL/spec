@@ -176,10 +176,10 @@ together have a unique identifier. The object may contain a sequence of versions
 evolution of the object's contents.
 
 * <a name="dfn-ocfl-object-root"/>**OCFL Object Root:** The base directory of an [OCFL Object](#dfn-ocfl-object),
-identified by a \[[NAMASTE](#ref-namaste)\] file "0=ocfl_object_1.1".
+identified by a \[[NAMASTE](#ref-namaste)\] file "0=ocfl_object_2.0".
 
 * <a name="dfn-ocfl-storage-root"/>**OCFL Storage Root:** A base directory used to store OCFL Objects, identified by a
-\[[NAMASTE](#ref-namaste)\] file "0=ocfl_1.1".
+\[[NAMASTE](#ref-namaste)\] file "0=ocfl_2.0".
 
 * <a name="dfn-ocfl-version"/>**OCFL Version:** The state of an [OCFL Object](#dfn-ocfl-object)'s content which is
 constructed using the incremental changes recorded in the sequence of corresponding and prior version directories.
@@ -228,7 +228,7 @@ object validation. The structure for an object with one version is shown in the 
 
 ```
 [object_root]
-    ├── 0=ocfl_object_1.1
+    ├── 0=ocfl_object_2.0
     ├── inventory.json
     ├── inventory.json.sha512
     └── v1
@@ -378,7 +378,7 @@ resolvable. For example, URNs \[[RFC8141](#ref-rfc8141)\] <span class="rfc2119">
 * `type`: A type for the inventory JSON object that also serves to document the OCFL specification version that the
 inventory complies with. In the object root inventory this <span id="E038" class="rfc2119">MUST</span> be the URI of the
 inventory section of the specification version matching the object conformance declaration. For the current
-specification version the value is `https://ocfl.io/1.1/spec/#inventory`.
+specification version the value is `https://ocfl.io/2.0/spec/#inventory`.
 
 * `digestAlgorithm`: The digest algorithm used for calculating digests for content-addressing within the OCFL Object and
 for the [Inventory Digest](#inventory-digest). This <span id="E039" class="rfc2119">MUST</span> be the algorithm used in
@@ -684,8 +684,8 @@ The following example OCFL Storage Root represents the minimal set of files and 
 
 ```
 [storage_root]
-    ├── 0=ocfl_1.1
-    ├── ocfl_1.1.md        (human-readable text of the OCFL specification; optional)
+    ├── 0=ocfl_2.0
+    ├── ocfl_2.0.md        (human-readable text of the OCFL specification; optional)
     └── ocfl_layout.json   (description of storage hierarchy layout; optional)
 ```
 
@@ -802,7 +802,7 @@ The following example OCFL Object has content that is a single file (`file.txt`)
 
 ```
 [object root]
-    ├── 0=ocfl_object_1.1
+    ├── 0=ocfl_object_2.0
     ├── inventory.json
     ├── inventory.json.sha512
     └── v1
@@ -822,7 +822,7 @@ The inventory for this OCFL Object, the same both at the top-level and in the `v
   "manifest": {
     "7545b8...f67": [ "v1/content/file.txt" ]
   },
-  "type": "https://ocfl.io/1.1/spec/#inventory",
+  "type": "https://ocfl.io/2.0/spec/#inventory",
   "versions": {
     "v1": {
       "created": "2018-10-02T12:00:00Z",
@@ -846,7 +846,7 @@ The following example OCFL Object has three versions:
 
 ```
 [object root]
-    ├── 0=ocfl_object_1.1
+    ├── 0=ocfl_object_2.0
     ├── inventory.json
     ├── inventory.json.sha512
     ├── v1
@@ -899,7 +899,7 @@ fixity information using `md5` and `sha1` digest algorithms, and minimal metadat
     "cf83e1...a3e": [ "v1/content/empty.txt" ],
     "ffccf6...62e": [ "v1/content/image.tiff" ]
   },
-  "type": "https://ocfl.io/1.1/spec/#inventory",
+  "type": "https://ocfl.io/2.0/spec/#inventory",
   "versions": {
     "v1": {
       "created": "2018-01-01T01:01:01Z",
@@ -964,7 +964,7 @@ logical paths.
     "7545b8...f67": [ "v1/content/3bacb119a98a15c5" ],
     "af318d...3cd": [ "v1/content/9f2bab8ef869947d" ]
   },
-  "type": "https://ocfl.io/1.1/spec/#inventory",
+  "type": "https://ocfl.io/2.0/spec/#inventory",
   "versions": {
     "v1": {
       "created": "2019-03-14T20:31:00Z",
@@ -992,7 +992,7 @@ bag](https://datatracker.ietf.org/doc/html/rfc8493#section-4.1) given in the Bag
 
 ```
 [object root]
-    ├── 0=ocfl_object_1.1
+    ├── 0=ocfl_object_2.0
     ├── inventory.json
     ├── inventory.json.sha512
     └── v1
@@ -1013,7 +1013,7 @@ If, for example, a new directory were added in a subsequent version, the OCFL Ob
 
 ```
 [object root]
-    ├── 0=ocfl_object_1.1
+    ├── 0=ocfl_object_2.0
     ├── inventory.json
     ├── inventory.json.sha512
     ├── v1
@@ -1074,7 +1074,7 @@ The OCFL Inventory for this object would be as follows:
     "921d36...877": [ "v2/content/myfirstbag/data/27614-h/images/q173.png" ],
     "b8bdf1...927": [ "v2/content/myfirstbag/data/27614-h/images/q173.txt" ]
   },
-  "type": "https://ocfl.io/1.1/spec/#inventory",
+  "type": "https://ocfl.io/2.0/spec/#inventory",
   "versions": {
     "v1": {
       "created": "2018-10-09T11:20:29.209164Z",
@@ -1236,7 +1236,7 @@ the `manifests` directory, as we are not encapsulating the Moab object in an OCF
     "93884e...aae": [ "v0003/data/metadata/contentMetadata.xml" ],
     "4c5ab4...b02": [ "v0003/data/metadata/embargoMetadata.xml" ]
   },
-  "type": "https://ocfl.io/1.1/spec/#inventory",
+  "type": "https://ocfl.io/2.0/spec/#inventory",
   "versions": {
     "v1": {
       "created": "2019-03-14T20:31:00Z",
@@ -1301,11 +1301,11 @@ valid.
 
 ```
 [storage root]
-    ├── 0=ocfl_1.1
+    ├── 0=ocfl_2.0
     ├── extensions
     │   └── 0000-example-extension
     │       └── file-example.txt
-    ├── ocfl_1.1.txt
+    ├── ocfl_2.0.txt
     └── ocfl_layout.json
 ```
 
@@ -1316,7 +1316,7 @@ The following example OCFL Object has an extension containing custom content. Th
 
 ```
 [object root]
-    ├── 0=ocfl_object_1.1
+    ├── 0=ocfl_object_2.0
     ├── inventory.json
     ├── inventory.json.sha512
     ├── extensions

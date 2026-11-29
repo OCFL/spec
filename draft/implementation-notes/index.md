@@ -201,20 +201,20 @@ more than a few thousand files so this arrangement is best suited to repositorie
 many OCFL Storage Roots).
 ```
 [storage_root]
-                ├── 0=ocfl_1.1
-                ├── ocfl_1.1.html (optional copy of the OCFL specification)
+                ├── 0=ocfl_2.0
+                ├── ocfl_2.0.html (optional copy of the OCFL specification)
                 ├── d45be626e024
-                |   ├── 0=ocfl_object_1.1
+                |   ├── 0=ocfl_object_2.0
                 |   ├── inventory.json
                 |   ├── inventory.json.sha512
                 |   └── v1...
                 ├── d45be626e036
-                |   ├── 0=ocfl_object_1.1
+                |   ├── 0=ocfl_object_2.0
                 |   ├── inventory.json
                 |   ├── inventory.json.sha512
                 |   └── v1...
                 ├── 3104edf0363a
-                |   ├── 0=ocfl_object_1.1
+                |   ├── 0=ocfl_object_2.0
                 |   ├── inventory.json
                 |   ├── inventory.json.sha512
                 |   └── v1...
@@ -229,8 +229,8 @@ pairtree creates a large number of directories which will be sparsely populated 
 large. Traversing all these directories during validation or rebuilding operations can be slow.
 ```
 [storage_root]
-                ├── 0=ocfl_1.1
-                ├── ocfl_1.1.html (optional copy of the OCFL specification)
+                ├── 0=ocfl_2.0
+                ├── ocfl_2.0.html (optional copy of the OCFL specification)
                 ├── d4
                 |   └── 5b
                 |       └── e6
@@ -238,11 +238,11 @@ large. Traversing all these directories during validation or rebuilding operatio
                 |               └── e0
                 |                   ├── 24
                 |                   |   └──d45be626e024
-                |                   |       ├── 0=ocfl_object_1.1
+                |                   |       ├── 0=ocfl_object_2.0
                 |                   |       └── ...
                 |                   └── 36
                 |                       └──d45be626e036
-                |                           ├── 0=ocfl_object_1.1
+                |                           ├── 0=ocfl_object_2.0
                 |                           └── ...
                 ├── 31
                 |   └── 04
@@ -251,7 +251,7 @@ large. Traversing all these directories during validation or rebuilding operatio
                 |               └── 36
                 |                   └── 3a
                 |                       └── 3104edf0363a
-                |                           ├── 0=ocfl_object_1.1
+                |                           ├── 0=ocfl_object_2.0
                 |                           └── ...
                 └── ...
 ```
@@ -262,22 +262,22 @@ granularity, and only a limited number of the identifier digits are used to gene
 triples and three levels with example above yields:
 ```
 [storage_root]
-                ├── 0=ocfl_1.1
-                ├── ocfl_1.1.html (optional copy of the OCFL specification)
+                ├── 0=ocfl_2.0
+                ├── ocfl_2.0.html (optional copy of the OCFL specification)
                 ├── d45
                 |   └── be6
                 |       └── 26e
                 |           ├──d45be626e024
-                |           |  ├── 0=ocfl_object_1.1
+                |           |  ├── 0=ocfl_object_2.0
                 |           |  └── ...
                 |           └──d45be626e036
-                |              ├── 0=ocfl_object_1.1
+                |              ├── 0=ocfl_object_2.0
                 |              └── ...
                 ├── 310
                 |   └── 4ed
                 |       └── f03
                 |           └── 3104edf0363a
-                |               ├── 0=ocfl_object_1.1
+                |               ├── 0=ocfl_object_2.0
                 |               └── ...
                 └── ...
 ```
@@ -394,7 +394,7 @@ The starting `v1` file layout is:
 
 ```
 [object root]
-    ├── 0=ocfl_object_1.1
+    ├── 0=ocfl_object_2.0
     ├── inventory.json
     ├── inventory.json.sha256
     └── v1
@@ -416,7 +416,7 @@ and the corresponding inventory is:
       "v1/content/file.txt"
     ]
   },
-  "type": "https://ocfl.io/1.1/spec/#inventory",
+  "type": "https://ocfl.io/2.0/spec/#inventory",
   "versions": {
     "v1": {
       "created": "2020-01-01T01:01:01",
@@ -442,7 +442,7 @@ choice. The file layout of the object with `v2` is:
 
 ```
 [object root]
-    ├── 0=ocfl_object_1.1
+    ├── 0=ocfl_object_2.0
     ├── inventory.json
     ├── inventory.json.sha512
     ├── v1
@@ -474,7 +474,7 @@ and the corresponding `v2` inventory is:
       "v1/content/file.txt"
     ]
   },
-  "type": "https://ocfl.io/1.1/spec/#inventory",
+  "type": "https://ocfl.io/2.0/spec/#inventory",
   "versions": {
     "v1": {
       "created": "2020-01-01T01:01:01",
